@@ -22,6 +22,7 @@ npm run lint
 | `/search` | Live search across names, stones, collections and specs |
 | `/house` | Story, four promises, the gold rate with a worked price example, how a piece is made, client services FAQ |
 | `/stores` | Three stores and an appointment form that opens as a WhatsApp message |
+| `/deep-end` | The Deep End: a Paraíba tourmaline edit told as one scroll-driven film (night pool, Tailwind v4, Lenis, a 481-frame WebP sequence in `public/frames`). It is its own root layout (`app/(film)`), so its Tailwind theme never touches the rest of the site; its source is in `app/film`. The bag there reserves on WhatsApp |
 
 ## Make it yours
 
